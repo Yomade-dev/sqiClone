@@ -1,0 +1,26 @@
+.container {
+  /* text-align: center; */
+  max-width: 1200px;   
+  margin: 0 auto;
+  padding: 0 40px;
+  margin-left: 180px;
+}
+.programs-grid {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px; 
+  align-items: flex-start;
+}
+
+.program-column {
+  flex: 1;
+ }
+ .detail-row {
+  border-bottom: 1px solid #7ec8e3; /* or whatever exact blue */
+  padding-bottom: 8px;
+  margin-bottom: 12px;
+  line-height: 1.6;
+}
+/* .detail-row:last-child {
+  border-bottom: none;
+} */
